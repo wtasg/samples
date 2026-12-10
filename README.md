@@ -78,7 +78,7 @@ For detailed setup, installation, and run instructions, refer to the [HTTP/2 & H
 
 ### 7. [HTTP/3 & HTTPS Dual Express Example](/node-express-http3-example/README.md)
 
-A Node.js and Express web application running over HTTP/3 (QUIC) and HTTPS:
+A Node.js and Express web application running over HTTP/3 (QUIC) with `@currentspace/http3` 1.0.1 and over HTTPS:
 
 - Automatic SSL/TLS key and certificate generation on startup.
 - Endpoint `/heartbeat` to check server health and uptime.

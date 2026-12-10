@@ -28,7 +28,7 @@ The project uses the `@currentspace/http3` library (powered by Cloudflare's Rust
 
 2. **Install Dependencies**:
    ```bash
-   npm install
+   npm ci
    ```
 
 3. **Build SSL/TLS Certificates**:
