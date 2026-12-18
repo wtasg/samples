@@ -45,7 +45,7 @@ Make sure you have [Node.js](https://nodejs.org/) (v19+ recommended for HTTP/2 s
 Install the required npm packages:
 
 ```bash
-npm install
+npm ci
 ```
 
 ### Build Step

@@ -13,7 +13,7 @@ This sample builds a Go library as a C shared library and calls its exported fun
 From this directory:
 
 ```sh
-npm install
+npm ci
 npm start
 ```
 

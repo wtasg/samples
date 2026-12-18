@@ -87,7 +87,7 @@ To install dependencies and run the tests:
 
 ```bash
 # Install NodeJS dependencies
-npm install
+npm ci
 
 # Run the Playwright functional tests
 npx playwright test

@@ -37,7 +37,7 @@ A web application demonstrating **Rust compiled to WebAssembly**, running native
 3. Install Node.js dependencies, build the WASM module, and start the server:
 
    ```bash
-   npm install
+   npm ci
    npm start
    ```
 

@@ -25,7 +25,7 @@ A Node.js and Express web application demonstrating **full-duplex real-time comm
 1. Install dependencies:
 
    ```bash
-   npm install
+   npm ci
    ```
 
 2. Generate SSL/TLS certificates and start the server:
