@@ -52,7 +52,7 @@ Navigate to the project folder and install the dependencies:
 
 ```bash
 cd electron-canvas-example
-npm install
+npm ci
 ```
 
 ### Running the Application

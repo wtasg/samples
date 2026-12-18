@@ -7,6 +7,6 @@
     "start": "npm run build && node node/index.js"
   },
   "dependencies": {
-    "koffi": "^3.4.0"
+    "koffi": "^3.5.1"
   }
 }

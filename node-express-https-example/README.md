@@ -40,7 +40,7 @@ Make sure you have [Node.js](https://nodejs.org/) and `openssl` (for certificate
 Install the required npm packages:
 
 ```bash
-npm install
+npm ci
 ```
 
 ### Build Step

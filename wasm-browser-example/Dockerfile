@@ -12,7 +12,7 @@ WORKDIR /app
 COPY . .
 
 # Build WASM
-RUN npm install && npm run build
+RUN npm ci && npm run build
 
 # ── Runtime stage ─────────────────────────────────────────────
 FROM node:24-slim
@@ -21,7 +21,7 @@ WORKDIR /app
 USER node
 
 COPY --chown=node:node package*.json ./
-RUN npm install --production
+RUN npm ci --omit=dev
 
 # Copy built artifacts
 COPY --chown=node:node --from=builder /app/server.js ./
